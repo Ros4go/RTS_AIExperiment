@@ -59,6 +59,8 @@
     - Sélection automatique de la formation la plus adaptée à la mission.
     - Changement de la formation possible
 
+![Gameplay](Assets/Ressources/AI_Behavior.gif)    
+
 ## Fonctionnement global
 
 - **1. Gathering**  
@@ -95,6 +97,8 @@
 - **Robuste**  
   - Fallbacks sur certains goals (ex : production d’unités si blocage, replanification GOAP en cas d’échec).
   - Gestion mémoire de l’influence et du fog.
+ 
+![Gameplay](Assets/Ressources/AI_Exemple.mp4)    
 
 ## Sources & Inspirations
 
